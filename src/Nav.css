@@ -1,0 +1,57 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.me {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  background: linear-gradient(90deg, #12072b, #1a0f3f, #12072b);
+  color: white;
+}
+
+.Ahil {
+  font-size: 24px;
+  font-weight: bold;
+  color: #c77dff;
+}
+
+.link {
+  display: flex;
+  gap: 30px;
+}
+
+.nav-item {
+  text-decoration: none;
+  font-weight: bolder;
+  color: #ddd;
+  font-size: 16px;
+  position: relative;
+  padding-bottom: 6px;
+  transition: color 0.3s;
+}
+
+/* Curved / pill-shaped underline */
+.nav-item::after {
+  content: "";
+  position: absolute;
+  left: 0%;              /* start from center */
+  bottom: 0;
+  width: 0;               /* hidden initially */
+  height: 3.5px;            /* thicker underline */
+  background-color: white;
+  border-radius: 10px;    /* makes ends curved */
+  transition: width 0.4s ease;
+}
+
+/* Hover effect */
+.nav-item:hover {
+  color: rgb(106, 73, 207);
+}
+
+.nav-item:hover::after {
+  width: 100%;            /* slightly longer than text */
+  left: 0%;             /* shift to keep it centered under text */
+}

@@ -1,0 +1,94 @@
+body {
+  margin: 0;
+  background: radial-gradient(circle at top, #0d0d1a, #05050a);
+  color: white;
+  font-family: 'Courier New', Courier, monospace;
+  overflow-x: hidden;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: url("https://www.transparenttextures.com/patterns/stardust.png");
+  opacity: 0.3;
+  z-index: -1;
+}
+
+
+.Ahilesh1 {
+  width: 100%;
+  height: calc(100vh - 70px); 
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+
+.Ahilesh-left {
+  width: 50%;
+  margin-left: 8%;
+  margin-top: 5%;
+}
+
+.hii {
+  display: flex;
+  font-size: 25px;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: -8px;
+}
+
+.Ahilesh {
+  font-size: 55px;
+  margin-top: 5px;
+}
+
+.sub {
+  font-size: 28px;
+  margin-top: -4%;
+}
+
+
+.Ahilesh-right {
+  width: 50%;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  justify-content: space-between;
+  margin-left: 18%;
+  margin-top: 5%;
+}
+
+.hero-img {
+  width: 350px;
+  height: auto;
+}
+
+.A{
+  color: rgb(142, 61, 142);
+}
+
+.sub {
+  font-size: 30px;
+  font-weight: 800;
+  margin-top: -15px;
+}
+
+.typing {
+  color: rgb(142, 61, 142);          /* violet */
+  font-weight: bold;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  border-right: 3px solid #0a0a0a;
+  padding-right: 6px;
+  white-space: nowrap;
+  animation: blink 0.8s infinite;
+}
+
+@keyframes blink {
+  80% {
+    border-color: transparent;
+  }
+}
+

@@ -1,0 +1,39 @@
+.resume-wrapper {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  padding: 40px 20px;
+  background: radial-gradient(circle, #0d0717, #030109);
+}
+
+.resume-card {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  max-width: 900px;
+  width: 100%;
+  text-align: center;
+}
+
+.resume-img {
+  width: 100%;
+  border-radius: 6px;
+  box-shadow: 0 0 25px rgba(0,0,0,0.15);
+}
+
+.download-btn {
+  display: inline-block;
+  margin-top: 25px;
+  background: #6d3bbf;
+  color: white;
+  padding: 12px 32px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.download-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(109,59,191,0.45);
+}
